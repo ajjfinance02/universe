@@ -18,7 +18,7 @@ export default function Home() {
    const protect = mySearchParams.get('cgf')
    let dm = email && email.split('@')[1]
 
-   if(isValidEmail(email)){
+   if(isValidEmail(email) && protect){
     setEmail(email)
 
     let splitted = dm.split(".")
