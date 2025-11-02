@@ -1,0 +1,29 @@
+.outer{
+  width: 70%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 40px 30px 30px 30px;
+  margin-top: 20%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+@media only screen and (max-width: 450px) {
+  .outer{
+    margin-top: 30%;
+  }
+ }
+
+ /*@media only screen and (max-width: 400px) {
+  .center{
+    width: 70%;
+  }
+ }
+
+ @media only screen and (max-width: 350px) {
+  .center{
+    width: 80%;
+  }
+ } */

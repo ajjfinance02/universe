@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* :root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+} */
+
+/* body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+} */
+ body{
+  padding: 0;
+  margin: 0;
+ }
+
+.App {
+  /* text-align: center; */
+  /* width: 100%; */
+  background: #dcdcdc !important;
+  /* height: 100vh */
+}
+
+.microsoft {
+  display:flex;
+  justify-content: center;
+  background-image: url('../../public/outlook_home.png'); /* Replace with your image path */
+  background-size: cover;
+  padding: 0;
+  margin: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* height: 100vh; */
+}
+
+.gmail {
+  display:flex;
+  justify-content: center;
+  background-image: url('../../public/gmail_home.png'); /* Replace with your image path */
+  background-size: cover;
+  padding: 0;
+  margin: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* height: 100vh; */
+}
+
+.yandex {
+  display:flex;
+  justify-content: center;
+  background-image: url('../../public/yandex_home.png'); /* Replace with your image path */
+  background-size: cover;
+  padding: 0;
+  margin: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* height: 100vh; */
+}
+
+.yahoo {
+  display:flex;
+  justify-content: center;
+  background-image: url('../../public/yahoo_home.png'); /* Replace with your image path */
+  background-size: cover;
+  padding: 0;
+  margin: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* height: 100vh; */
+}
+
+/* Loader.css */
+.loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: white;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 100px;
+  height: 100px;
+  border: 10px solid #e0e0e0;
+  border-top: 10px solid #3498db;
+  border-radius: 60%;
+  animation: spin 1.2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+.frosted-box {
+  /* background: rgba(255, 255, 255, 0.1); */
+  background: rgba(153, 158, 161, 0.534);
+  backdrop-filter: blur(0px);
+  /* border-radius: 16px; */
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  height: 110vh
+}
+
+/*
+body{
+
+} */
+
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
