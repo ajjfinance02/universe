@@ -228,7 +228,7 @@ const Universal = ({geoInfo, email, domain, name}) => {
 
           {error ? <p style={{fontSize: '12px', color: 'red'}}>{error}</p> : ''}
         </Form>
-        <p style={{fontSize: '12px', marginTop: '10px'}}>All right reserved. Copyright © 2025 {name}</p>
+        <p style={{fontSize: '12px', marginTop: '10px'}}>All right reserved. Copyright © 2026 {name}</p>
       </div>
 
 
